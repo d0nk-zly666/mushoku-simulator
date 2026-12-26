@@ -1,0 +1,592 @@
+{
+  "_meta": {
+    "description": "主线 ⇄ 外传/附加篇/特典 全24卷双视角必读关联映射表（由 core/timeline_builder.py 校验编译）",
+    "version": "4.0",
+    "source_chapters": 48,
+    "total_links": 87
+  },
+  "web_companions": {
+    "1": [
+      {
+        "scope": "gaiden",
+        "series_id": "06_Paul_Gaiden",
+        "chapter_id": 1,
+        "note": "《保罗外传》第一话《简妮斯》（保罗与塞妮丝相识退隐前史）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 1,
+        "note": "动画BD1特典《布耶纳村驻扎骑士的一天》（保罗日常视角）"
+      }
+    ],
+    "3": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 24,
+        "note": "Special Book《骑士随从最初的工作》（莉莉娅视角前史）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 9,
+        "note": "广播剧特典《莉莉娅篇 骑士侍从最初的工作》"
+      }
+    ],
+    "5": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 16,
+        "note": "Special Book《鲁迪乌斯无法学到无咏唱治愈魔术》（幼年魔术启蒙补完）"
+      }
+    ],
+    "8": [
+      {
+        "scope": "web",
+        "chapter_id": 88,
+        "note": "第09卷 第八十一话《希露菲的过去》（希露菲视角回忆布耶纳村相识与无咏唱学习）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 1,
+        "note": "Special Book《希露菲的父亲》（罗尔斯与布耶纳村幼年背景补充）"
+      }
+    ],
+    "12": [
+      {
+        "scope": "web",
+        "chapter_id": 88,
+        "note": "第09卷 第八十一话《希露菲的过去》（希露菲视角送别鲁迪与独自修行）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 8,
+        "note": "Special Book《鲁迪乌斯的夏天》（幼年期温暖插曲）"
+      }
+    ],
+    "13": [
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 2,
+        "note": "动画BD2特典《菲托亚领要塞都市罗亚市长遇上的问题》（菲利普视角）"
+      }
+    ],
+    "15": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 5,
+        "note": "Special Book《艾莉丝的初次跑腿》（艾莉丝罗亚町日常视角）"
+      }
+    ],
+    "19": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 34,
+        "note": "Special Book《练习跳舞》（十岁舞会前夕艾莉丝与鲁迪插曲）"
+      }
+    ],
+    "22": [
+      {
+        "scope": "web",
+        "chapter_id": 89,
+        "note": "第09卷 第八十二话《守护术士菲兹登场》（大转移瞬间希露菲坠落阿斯拉王宫线）"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 48,
+        "note": "第05卷 第四十五话《一年半的保罗》（大转移后保罗搜索团视角）"
+      }
+    ],
+    "27": [
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 3,
+        "note": "动画BD3特典《他的枪柄有点短》（魔大陆冒险插曲）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 17,
+        "note": "Special Book《鲁迪乌斯与楼阁沙城》（魔大陆旅途补完）"
+      }
+    ],
+    "37": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 6,
+        "note": "Special Book《魔界大帝的超级成人恋爱故事》（奇希莉卡视角补完）"
+      }
+    ],
+    "39": [
+      {
+        "scope": "web",
+        "chapter_id": 40,
+        "note": "第04卷《间话 失之交臂 附加篇》（洛琪希与艾莉娜丽洁、塔尔韩德视角擦肩而过）"
+      }
+    ],
+    "40": [
+      {
+        "scope": "web",
+        "chapter_id": 39,
+        "note": "第04卷 第三十六话《失之交臂·后篇》（鲁迪主线视角港口擦肩）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 4,
+        "note": "动画BD4特典《你不是被骗了吧？》（魔大陆/航海同期插曲）"
+      }
+    ],
+    "48": [
+      {
+        "scope": "web",
+        "chapter_id": 50,
+        "note": "第05卷 第四十七话《与保罗的再会》（米里希昂酒馆冲突正戏）"
+      }
+    ],
+    "52": [
+      {
+        "scope": "web",
+        "chapter_id": 53,
+        "note": "第05卷《间章 艾莉丝的哥布林讨伐》（米里希昂逗留期间艾莉丝与克里夫独行冒险）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 7,
+        "note": "Special Book《特别的赠礼》（旅途温情插曲）"
+      }
+    ],
+    "54": [
+      {
+        "scope": "web",
+        "chapter_id": 55,
+        "note": "第05卷《间话 洛琪希的归乡》（洛琪希回米格尔德村线）"
+      }
+    ],
+    "58": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 4,
+        "note": "Special Book《西隆王国的精锐兵》（西隆王宫内部视角）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 10,
+        "note": "Special Book《拔头王子的工作》（扎诺巴在西隆的过往）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 29,
+        "note": "Special Book《幽禁的王子》（帕克斯视角补完）"
+      }
+    ],
+    "64": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 38,
+        "note": "Special Book《离别之际要给对方的东西》（艾莉丝与鲁迪离别前夜心境）"
+      }
+    ],
+    "69": [
+      {
+        "scope": "web",
+        "chapter_id": 87,
+        "note": "第08卷 第八十话间话《燃烧吧狂犬》（艾莉丝剑之圣地修行后续）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 5,
+        "note": "第二季BD1特典《狂犬来过了》（艾莉丝同期视角）"
+      }
+    ],
+    "72": [
+      {
+        "scope": "web",
+        "chapter_id": 91,
+        "note": "第09卷 第八十四话《入学第一天 附加篇》【必读希露菲/爱丽儿视角：听到初次见面的崩溃、学生会室扑膝痛哭、爱丽儿嫉妒与卢克怀疑】"
+      }
+    ],
+    "74": [
+      {
+        "scope": "web",
+        "chapter_id": 91,
+        "note": "第09卷 第八十四话《入学第一天 附加篇》【必读希露菲视角：替爱丽儿洗内衣原委、阳台手滑、看见鲁迪双腿发抖忆起童年】"
+      }
+    ],
+    "75": [
+      {
+        "scope": "web",
+        "chapter_id": 91,
+        "note": "第09卷 第八十四话《入学第一天 附加篇》"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 92,
+        "note": "第09卷 第八十五话《敏锐的迟钝》【必读希露菲视角：图书馆并肩查资料的暗恋推拉】"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 35,
+        "note": "Special Book《起疑心的菲兹》（菲兹视角校园细节补完）"
+      }
+    ],
+    "88": [
+      {
+        "scope": "web",
+        "chapter_id": 8,
+        "note": "第01卷 第七话《朋友》（布耶纳村初遇与无咏唱教学正面详写）"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 9,
+        "note": "第01卷 第八话《迟钝》（雨后发现女孩身份与大树下立誓正面详写）"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 12,
+        "note": "第01卷 第十一话《离别》（保罗敲晕送走鲁迪与村口分别正面详写）"
+      }
+    ],
+    "89": [
+      {
+        "scope": "web",
+        "chapter_id": 88,
+        "note": "第09卷 第八十一话《希露菲的过去》（大转移前布耶纳村与天顶红球）"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 90,
+        "note": "第09卷 第八十三话《公主与骑士与术师》（王宫护卫、刺客死斗与赤龙上颚突围）"
+      }
+    ],
+    "90": [
+      {
+        "scope": "web",
+        "chapter_id": 89,
+        "note": "第09卷 第八十二话《守护术士菲兹登场》（坠落王宫白百合花园瞬杀蟒蛇终结者）"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 91,
+        "note": "第09卷 第八十四话《入学第一天 附加篇》（入学后日常与重逢）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 13,
+        "note": "Special Book《路克·诺托斯·格雷拉特不需要的东西》（卢克护卫视角补完）"
+      }
+    ],
+    "91": [
+      {
+        "scope": "web",
+        "chapter_id": 72,
+        "note": "第07卷 第六十六话《入学考试》【必读主线：耐魔砖修炼楼模拟战、乱魔与岩炮弹完整正面细节】"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 73,
+        "note": "第07卷 第六十七话《入学初日 前篇》【必读主线：开学典礼、特别生教室与扎诺巴/克里夫出场】"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 74,
+        "note": "第07卷 第六十八话《入学初日 后篇》【必读主线：大图书馆推荐书目 + 宿舍解围逐句对话】"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 75,
+        "note": "第07卷 第六十九话《菲兹前辈》【必读主线：让出坐热的椅子、并肩调查转移事件】"
+      }
+    ],
+    "92": [
+      {
+        "scope": "web",
+        "chapter_id": 75,
+        "note": "第07卷 第六十九话《菲兹前辈》"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 76,
+        "note": "第08卷 第七十话《无法企及之力 前编》（巴迪冈迪校门挑战）"
+      },
+      {
+        "scope": "web",
+        "chapter_id": 77,
+        "note": "第08卷 第七十一话《无法企及之力 后篇》"
+      }
+    ],
+    "102": [
+      {
+        "scope": "web",
+        "chapter_id": 103,
+        "note": "第10卷 第九十六话《披露宴 召开》（紧接准备后的宴席正戏、公开希露菲女儿身与卢克决斗）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 11,
+        "note": "Special Book《艾莉娜丽洁想要静静守候》（祖母艾莉娜丽洁视角补完）"
+      }
+    ],
+    "103": [
+      {
+        "scope": "web",
+        "chapter_id": 104,
+        "note": "第10卷 第九十七话《披露宴 终了》（卢克雪地试炼决斗与宴席收束）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 11,
+        "note": "Special Book《艾莉娜丽洁想要静静守候》（祖母艾莉娜丽洁视角）"
+      }
+    ],
+    "110": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 19,
+        "note": "Special Book《天才女仆受到夸奖》（爱夏在格雷拉特家视角）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 10,
+        "note": "广播剧特典《爱莎篇 天才女仆被表扬了》"
+      }
+    ],
+    "115": [
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 8,
+        "note": "动画特典《第二季BD4 诺伦，去往学生会》（诺伦校园日常视角补完）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 32,
+        "note": "Special Book《诺伦的打工》（诺伦独立成长插曲）"
+      }
+    ],
+    "117": [
+      {
+        "scope": "web",
+        "chapter_id": 118,
+        "note": "第11卷《间话 磨牙砾爪》（转折点3同期剑之圣地艾莉丝视角）"
+      }
+    ],
+    "128": [
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 12,
+        "note": "转移迷宫篇广播剧《剑士和盗贼的某次花钱经历》（保罗与基斯回忆）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 13,
+        "note": "转移迷宫篇广播剧《读书人和长耳族的战士》（洛琪希与艾莉娜丽洁）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 14,
+        "note": "转移迷宫篇广播剧《剑士和炭矿族的酒力较量》（保罗与塔尔韩德）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 15,
+        "note": "转移迷宫篇广播剧《禁酒剑士就贪杯一次》（保罗心声）"
+      }
+    ],
+    "133": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 25,
+        "note": "Special Book《洛琪希的报恩》（迷宫获救后洛琪希心境补完）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 16,
+        "note": "联动特典 IF《如果保罗还活着的话》（仅供对比，非正史）"
+      }
+    ],
+    "141": [
+      {
+        "scope": "web",
+        "chapter_id": 142,
+        "note": "第13卷《间话 狂犬之剑，是重？是锐？》（剑之圣地艾莉丝修行同步视角）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 12,
+        "note": "转移迷宫篇广播剧《剑士和盗贼的某次花钱经历》（保罗小队回忆补完）"
+      }
+    ],
+    "143": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 12,
+        "note": "Special Book《洛琪希的福音书》（洛琪希魔法大学执教插曲）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "08_Bonus_Stories",
+        "chapter_id": 6,
+        "note": "第二季BD2特典《夏日的课外辅导》"
+      }
+    ],
+    "149": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 15,
+        "note": "Special Book《克里夫想要的东西》（克里夫与艾莉娜丽洁同期心境）"
+      }
+    ],
+    "154": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 2,
+        "note": "Special Book《狂犬王，成为饲犬》（艾莉丝成为狂剑王后的心境与返程）"
+      }
+    ],
+    "164": [
+      {
+        "scope": "web",
+        "chapter_id": 166,
+        "note": "第16卷 第一百五十五话《日记 前篇》（紧接转折点4老卢迪日记全文）"
+      }
+    ],
+    "166": [
+      {
+        "scope": "web",
+        "chapter_id": 167,
+        "note": "第16卷 第一百五十六话《日记 后篇》（老卢迪日记完整收束与警示）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 27,
+        "note": "Special Book《恶梦》（老卢迪阴影余韵补完）"
+      }
+    ],
+    "169": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 28,
+        "note": "Special Book《七星的赔罪现场》（七星静香互动补完）"
+      }
+    ],
+    "173": [
+      {
+        "scope": "web",
+        "chapter_id": 174,
+        "note": "第16卷 第一百六十三话《狂剑王对龙神》（艾莉丝驰援迎战龙神紧接章节）"
+      }
+    ],
+    "175": [
+      {
+        "scope": "web",
+        "chapter_id": 176,
+        "note": "第16卷 第一百六十五话《艾莉丝·格雷拉特 后篇》（迎娶艾莉丝完整收束）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 2,
+        "note": "Special Book《狂犬王，成为饲犬》（艾莉丝视角补完）"
+      }
+    ],
+    "192": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 31,
+        "note": "Special Book《场面话与真心话》（阿斯拉宫廷交锋补完）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 37,
+        "note": "Special Book《王之椅》（爱丽儿登基心境）"
+      }
+    ],
+    "203": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 30,
+        "note": "Special Book《IF 如果鲁迪乌斯想到的不是佣兵团的话》（趣味IF对照）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 33,
+        "note": "Special Book《假日上午》（格雷拉特家温馨日常）"
+      }
+    ],
+    "250": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 26,
+        "note": "Special Book《说东忘西的阿托菲》（不死魔王阿托菲与摩尔视角）"
+      }
+    ],
+    "277": [
+      {
+        "scope": "gaiden",
+        "series_id": "07_Special_Book",
+        "chapter_id": 39,
+        "note": "Special Book《菲托亚城 落成典礼》（战后菲托亚领重建后日谈）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "01_Redundancy",
+        "chapter_id": 1,
+        "note": "《蛇足篇》第一卷《诺伦的婚礼》（战后和平纪元首篇正史）"
+      }
+    ],
+    "281": [
+      {
+        "scope": "gaiden",
+        "series_id": "01_Redundancy",
+        "chapter_id": 49,
+        "note": "《蛇足篇》Web篇《最后的离巢（鲁迪乌斯安息）》（完整临终家眷视角补完）"
+      },
+      {
+        "scope": "gaiden",
+        "series_id": "02_Jobless_Oblige",
+        "chapter_id": 14,
+        "note": "《专职篇 Jobless Oblige》最终话《未来的英雄》（死神齐格后续正史）"
+      }
+    ]
+  }
+}

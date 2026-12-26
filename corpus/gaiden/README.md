@@ -13,7 +13,7 @@
 - **正文纯文字数**：**901,646 字**（约 90.2 万字）
 - **单章平均字数**：约 **5,565 字**（极速检视单次消耗极低）
 - **排版规范**：口头台词锁定日式单直角引号 `「……」`，心声独白锁定双直角引号 `『……』`，100% 纯净无广告，附带规范 YAML Frontmatter。
-- **检索 CLI 工具**：`scripts/query_novel.py --gaiden` 或 `scripts/query_gaiden.py`
+- **检索 CLI 工具**：`python scripts/query_novel.py --gaiden`（或 `--all` 双库联搜）
 
 ---
 

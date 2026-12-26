@@ -71,7 +71,7 @@ def clean_html_to_markdown(raw_html: str) -> list:
     return clean_lines
 
 def main():
-    workspace = r'e:\无职转生'
+    workspace = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     epub_files = [f for f in os.listdir(workspace) if f.endswith('.epub')]
     if not epub_files:
         print('[ERROR] 未在工作区根目录下找到 .epub 文件！', file=sys.stderr)

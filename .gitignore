@@ -29,3 +29,25 @@ Desktop.ini
 .idea/
 *.sublime-project
 *.sublime-workspace
+
+# 历史备份（只留本地，git 历史中已有）
+backup/
+
+# Obsidian 本地工作区状态
+.obsidian/workspace.json
+
+# 可秒级重建的本地 SQLite 全文索引与运行时指针
+data/world.db
+data/world.db.tmp
+saves/.active_run
+saves/runs/*/memory.db
+
+# 玩家个人游玩章节、周目存档与含正文的离线阅读馆（本地保留，不上传 GitHub）
+chapters/*
+!chapters/README.md
+saves/current.md
+saves/runs/
+saves/slots/
+reader/index.html
+reader/exports/
+

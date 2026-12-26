@@ -17,7 +17,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 CORPUS_GAIDEN_DIR = os.path.join(BASE_DIR, 'corpus', 'gaiden')
-CACHE_DIR = os.path.join(BASE_DIR, 'raw_downloads', 'cache')
+CACHE_DIR = os.path.join(BASE_DIR, 'backup', 'raw_downloads', 'cache')
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 # ---------------- Text Cleaning Helpers ----------------

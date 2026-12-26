@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="parchment">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>无职转生：人生模拟器 · 六面世界编年史阅读馆 v7.0</title>
+<style>
+__READER_CSS__
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">六</div>
+      <div>
+        <h1>无职转生：人生模拟器</h1>
+        <small id="subtitle">六面世界编年史阅读馆 v7.0</small>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="reader">📖 连载阅读</button>
+      <button class="tab-btn" data-tab="status">🛡️ 状态与伏笔</button>
+      <button class="tab-btn" data-tab="npcs">🕸️ 羁绊与信息差</button>
+      <button class="tab-btn" data-tab="stats">📊 收藏与统计</button>
+      <button class="tab-btn" data-tab="timeline">⏳ 世界时钟</button>
+      <button class="tab-btn" data-tab="runs">📚 书架与世界线</button>
+    </nav>
+    <div class="controls">
+      <select id="runSelect" title="切换周目"></select>
+      <button class="ctrl-btn" id="glossaryBtn" title="浏览 64 位角色声纹百科">🎭 百科</button>
+      <button class="ctrl-btn" id="toggleSideBtn" title="折叠/展开目录">☰</button>
+      <button class="ctrl-btn" id="zenBtn" title="专注全屏模式 (快捷键 F)">🧘 专注</button>
+      <button class="ctrl-btn" id="fontMinus" title="缩小字号">A-</button>
+      <button class="ctrl-btn" id="fontPlus" title="放大字号">A+</button>
+      <select id="widthSelect" title="正文栏宽">
+        <option value="660px">窄栏</option>
+        <option value="780px">标准</option>
+        <option value="940px">宽屏</option>
+      </select>
+      <select id="themeSelect" title="配色主题">
+        <option value="parchment">羊皮纸</option>
+        <option value="dark">护眼暗夜</option>
+        <option value="paper">素雅宣纸</option>
+      </select>
+      <button class="ctrl-btn" id="helpBtn" title="快捷键速查 (按 ?)">?</button>
+    </div>
+  </header>
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <main class="main">
+    <section class="view active" id="view-reader">
+      <aside class="sidebar" id="sidebar">
+        <div class="side-head">
+          <input type="search" id="searchInput" placeholder="按 / 搜本周目正文、伏笔、角色..." />
+          <div class="side-stats">
+            <span id="sideCount">0 话</span>
+            <span id="sideWords">0 字</span>
+          </div>
+        </div>
+        <div class="ch-list" id="chapterList"></div>
+      </aside>
+      <div class="reader-scroll" id="readerScroll">
+        <article class="reader-paper" id="readerPaper"></article>
+      </div>
+    </section>
+
+    <section class="view" id="view-status">
+      <div class="panel-scroll"><div class="panel-wrap" id="statusContainer"></div></div>
+    </section>
+
+    <section class="view" id="view-npcs">
+      <div class="panel-scroll"><div class="panel-wrap" id="npcsContainer"></div></div>
+    </section>
+
+    <section class="view" id="view-stats">
+      <div class="panel-scroll"><div class="panel-wrap" id="statsContainer"></div></div>
+    </section>
+
+    <section class="view" id="view-timeline">
+      <div class="panel-scroll"><div class="panel-wrap" id="timelineContainer"></div></div>
+    </section>
+
+    <section class="view" id="view-runs">
+      <div class="panel-scroll"><div class="panel-wrap" id="runsContainer"></div></div>
+    </section>
+  </main>
+</div>
+
+<div class="zen-float">
+  <button class="ctrl-btn" onclick="selectChapter(state.chapterIdx - 1)">← 上话</button>
+  <button class="ctrl-btn" onclick="selectChapter(state.chapterIdx + 1)">下话 →</button>
+  <button class="ctrl-btn" onclick="toggleZen()">退出专注 (F)</button>
+</div>
+
+<div class="drawer-mask" id="drawerMask" onclick="closeDrawer()"></div>
+<aside class="drawer" id="charDrawer">
+  <div class="drawer-head">
+    <strong id="drawerTitle">角色百科</strong>
+    <div style="display:flex;gap:6px">
+      <button class="ctrl-btn" onclick="openGlossaryBrowser()">全部64人</button>
+      <button class="ctrl-btn" onclick="closeDrawer()">✕</button>
+    </div>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<div class="modal-mask" id="helpMask" onclick="closeHelp()">
+  <div class="kbd-modal" onclick="event.stopPropagation()">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <strong>⌨️ 阅读馆快捷键速查</strong>
+      <button class="ctrl-btn" onclick="closeHelp()">✕</button>
+    </div>
+    <div class="kbd-row"><kbd>/</kbd><span>定位并聚焦全文搜索框（支持单话多段直跳）</span></div>
+    <div class="kbd-row"><kbd>←</kbd> / <kbd>→</kbd><span>在连载阅读页切换上一话 / 下一话</span></div>
+    <div class="kbd-row"><kbd>F</kbd><span>切换专注无干扰全屏阅读模式</span></div>
+    <div class="kbd-row"><kbd>?</kbd><span>打开 / 关闭本快捷键速查弹窗</span></div>
+    <div class="kbd-row"><kbd>Esc</kbd><span>关闭抽屉、弹窗、搜索聚焦或退出专注模式</span></div>
+  </div>
+</div>
+
+<input type="file" id="bmImportFile" accept=".json" style="display:none" />
+<div class="toast" id="toast"></div>
+
+<script>
+const APP_DATA = __APP_DATA_JSON__;
+__READER_JS__
+</script>
+</body>
+</html>

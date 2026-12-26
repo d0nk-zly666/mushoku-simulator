@@ -3,12 +3,11 @@
 > 触发：任何有原著 NPC 说话的场景。
 
 ## 流程
-1. 运行 `python scripts/query_lore.py -c <角色名或别名>`（别名如 泥沼=鲁迪乌斯、狂犬/狂剑王=艾莉丝、龙神=奥尔斯帝德）。每次输出约 1.5KB，只取该角色。
+1. 若本轮已跑过 `turn_helper.py prepare`，直接对齐备课包里自动拉出的本话出场人物口癖即可；若临时有新 NPC 进场开口，补跑 `python scripts/query_lore.py -c <角色名或别名>`（支持 64 位角色与常用别名）。
 2. 对齐输出里的**口癖、语速、心理防御机制、反 OOC 禁令**再写台词。
-3. 一场戏出现多名 NPC 时，只为本轮开口的人各查一次。
-4. 需要核对更长的语言风格或多幕示范时，再按 `INDEX_ANCHORS.md` 读 `knowledge/07` 的对应切片，**不整本读 07**。
+3. 需要核对更长的文学引擎示范时，用 `python scripts/turn_helper.py section 07 <标题词>`，**不整本读 07**。
 
 ## 自检（写完前默念）
-- 台词是否像这个人，而不是像"通用角色"？
-- NPC 是否在谄媚、无理由倒戈或突然话多？
-- 需要还原原著对白时，用 `python scripts/query_novel.py --dialogue "<关键词>"` 查原文。
+- 台词是否像这个人，而不是通用模板腔？
+- NPC 是否在无理由谄媚、轻易倒戈或突然话多？
+- 需要还原原著原话时，用 `python scripts/query_novel.py --dialogue "<关键词>"` 查原文。

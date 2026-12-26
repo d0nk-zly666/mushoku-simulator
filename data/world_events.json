@@ -1,0 +1,317 @@
+{
+  "_meta": {
+    "description": "《无职转生》六面世界时钟 · 不可逆历史大事件表（供自由模式与岁月快进使用）",
+    "version": "4.0",
+    "count": 28
+  },
+  "events": [
+    {
+      "id": "WE-001",
+      "year": -100000,
+      "season": "太古",
+      "region": "六面世界",
+      "title": "五界崩毁与龙族大迁徙",
+      "impact": "伪人神挑拨神战致龙/魔/兽/海/天五界崩毁，初代龙神托孤拉普拉斯与奥尔斯帝德，残存生灵迁入人之世界。",
+      "visibility": "神话史诗",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-002",
+      "year": -7000,
+      "season": "远古",
+      "region": "巨大陆",
+      "title": "第一次人魔大战",
+      "impact": "初代魔界大帝奇希莉卡统帅五大魔王肆虐，初代勇者亚尔斯率七人同盟讨伐大帝。",
+      "visibility": "全球",
+      "hitogami_related": false,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-003",
+      "year": -4200,
+      "season": "远古",
+      "region": "巨大陆",
+      "title": "第二次人魔大战与巨大陆裂解",
+      "impact": "魔龙王拉普拉斯与斗神巴迪冈迪死战，轰碎巨大陆中央形成林古斯海，六大陆格局成型。",
+      "visibility": "全球",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-004",
+      "year": 1,
+      "season": "春",
+      "region": "中央大陆",
+      "title": "拉普拉斯战役终结 · 甲龙历元年确立",
+      "impact": "三英雄（甲龙王佩尔基乌斯、北神卡尔曼、黄金骑士阿鲁曼菲/乌鲁佩）讨伐魔神拉普拉斯，斯佩路德族遭魔枪诅咒背负千年恶名。",
+      "visibility": "全球",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-005",
+      "year": 330,
+      "season": "未知",
+      "region": "中央大陆",
+      "title": "第100代龙神奥尔斯帝德降临轮回起点",
+      "impact": "奥尔斯帝德每隔200年重启时间轮回的锚点开启，暗中搜寻拉普拉斯因子与人神使徒。",
+      "visibility": "绝对隐秘",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-006",
+      "year": 400,
+      "season": "全年",
+      "region": "中央大陆·阿斯拉王国",
+      "title": "黑狼之牙解散与保罗隐居布耶纳村",
+      "impact": "S级小队黑狼之牙分道扬镳，保罗携塞妮丝退隐任布耶纳村驻屯骑士，艾莉娜丽洁/基斯/塔尔韩德/基列奴各自飘零。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-007",
+      "year": 407,
+      "season": "春",
+      "region": "中央大陆·菲托亚领",
+      "title": "鲁迪乌斯与希露菲叶特降生",
+      "impact": "甲龙历407年鲁迪乌斯与希露菲叶特（4月）同岁降生于布耶纳村；同年艾莉丝（405年生）在罗亚町显露狂犬脾性。",
+      "visibility": "局部",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-008",
+      "year": 410,
+      "season": "春",
+      "region": "中央大陆·菲托亚领",
+      "title": "洛琪希受聘成为布耶纳村家庭教师",
+      "impact": "水圣级魔术师洛琪希赴布耶纳村执教两年（410~412年），并在毕业考见证鲁迪晋升水圣级。",
+      "visibility": "局部",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-009",
+      "year": 412,
+      "season": "初春",
+      "region": "中央大陆·菲托亚领",
+      "title": "诺伦与爱夏出生；鲁迪与希露菲结为挚友",
+      "impact": "塞妮丝诞下诺伦、莉莉娅诞下爱夏（均生于412年初）；同年夏鲁迪与希露菲在山丘结识并传授无咏唱魔术。",
+      "visibility": "局部",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-010",
+      "year": 414,
+      "season": "春",
+      "region": "中央大陆·菲托亚领",
+      "title": "鲁迪赴罗亚町任伯雷亚斯家家庭教师",
+      "impact": "保罗强制分离鲁迪与希露菲，鲁迪前往罗亚町教导艾莉丝三年（414~417年），期间从未返回布耶纳村。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-011",
+      "year": 417,
+      "season": "冬",
+      "region": "中央大陆·阿斯拉王国·菲托亚领",
+      "title": "【不可逆大灾变】菲托亚领特大转移事件",
+      "impact": "天顶红球引发时空反冲，整片菲托亚领十余万人被随机抛散至世界各地；希露菲坠落阿斯拉王宫救下爱丽儿发色转白；鲁迪与艾莉丝坠落魔大陆遇瑞杰路德；塞妮丝失踪于贝卡利特转移迷宫。",
+      "visibility": "全球震动",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-012",
+      "year": 418,
+      "season": "春~冬",
+      "region": "魔大陆 / 阿斯拉王都",
+      "title": "死路小队崛起 & 阿斯拉王宫暗杀潮",
+      "impact": "魔大陆『Dead End』声名鹊起，鲁迪获奇希莉卡赠『预知眼』；同期阿斯拉王都大流士与第一王子派对爱丽儿发动刺杀，守护术士『菲兹』诞生并率队流亡北方。",
+      "visibility": "区域",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-013",
+      "year": 419,
+      "season": "夏~秋",
+      "region": "米里斯大陆 / 北方大地",
+      "title": "米里希昂父子重逢 & 爱丽儿一行穿越赤龙上颚",
+      "impact": "保罗在米里斯建立菲托亚领搜索团与鲁迪爆发宿醉冲突后和解；同期爱丽儿、希露菲、卢克血战赤龙上颚抵达拉诺亚魔法大学。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-014",
+      "year": 420,
+      "season": "春~秋",
+      "region": "中央大陆南部·西隆王国 / 赤龙下颚",
+      "title": "西隆政变救出莉莉娅爱夏 & 【转折点2】龙神初遇",
+      "impact": "鲁迪依人神第5次托梦赴西隆遭帕克斯设伏，扎诺巴反水救场；归途在赤龙下颚遭遇龙神奥尔斯帝德洞胸重创，获七星求情捡回一命；艾莉丝断发独自赴剑之圣地修行。",
+      "visibility": "局部/隐秘",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-015",
+      "year": 421,
+      "season": "全年",
+      "region": "中央大陆北方大地",
+      "title": "『泥沼之鲁迪乌斯』扬名北方 & 菲托亚难民重建",
+      "impact": "鲁迪在北方大地以A级独行冒险者『泥沼』闻名搜寻母亲下落；巴榭兰特/拉诺亚一带北方魔物活跃；艾莉娜丽洁携情报北上寻找鲁迪。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-016",
+      "year": 422,
+      "season": "秋~冬",
+      "region": "中央大陆北方大地·拉诺亚王国",
+      "title": "拉诺亚魔法大学特招入学 & 菲兹重逢",
+      "impact": "鲁迪听从人神第7次托梦入学拉诺亚魔法大学，在第二练习场与『无言的菲兹』模拟战；七星静香启动召唤魔术研究。",
+      "visibility": "区域",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-017",
+      "year": 423,
+      "season": "春~冬",
+      "region": "北方大地·夏利亚 / 剑之圣地",
+      "title": "魔王巴迪冈迪来袭、雹之森相认与新婚筹备",
+      "impact": "不死魔王巴迪冈迪现身魔法大学遭鲁迪岩炮弹击碎半身；冬日雹之森山洞鲁迪与希露菲相认治愈心魔，购置翻修百年鬼屋；同期艾莉丝在剑之圣地突飞猛进。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-018",
+      "year": 424,
+      "season": "冬~秋",
+      "region": "北方大地·夏利亚 / 贝卡利特大陆",
+      "title": "格雷拉特披露宴、诺伦爱夏抵夏利亚 & 转移迷宫求援",
+      "impact": "披露宴公开希露菲女儿身与婚约，鲁迪雪地一招击败卢克；瑞杰路德护送诺伦与爱夏抵达夏利亚；希露菲怀孕；年末收到基斯发自贝卡利特大陆的求救信。",
+      "visibility": "区域",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-019",
+      "year": 425,
+      "season": "春~秋",
+      "region": "贝卡利特大陆·拉庞 / 转移迷宫",
+      "title": "【转移迷宫决战】讨伐九头龙与保罗牺牲",
+      "impact": "鲁迪违背人神第8次托梦赴贝卡利特，于迷宫深层救出陷入绝境的洛琪希；小队死战九头龙救出塞妮丝，保罗为护鲁迪战死，鲁迪失左手；返程迎娶洛琪希。",
+      "visibility": "区域震动",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-020",
+      "year": 426,
+      "season": "春~秋",
+      "region": "北方大地·夏利亚 / 剑之圣地",
+      "title": "【转折点4】老卢迪示警斩魔鼠 & 魔导铠战龙神臣服",
+      "impact": "长女露西诞生；艾莉丝于剑之圣地晋升狂剑王；老卢迪穿越示警粉碎魔石病惨剧，鲁迪斩杀地下室毒鼠保住洛琪希母女；受人神胁迫穿魔导铠MK-I决战龙神惨败，艾莉丝驰援，鲁迪宣誓效忠龙神获王级卷轴再生左手并迎娶艾莉丝。",
+      "visibility": "隐秘/格局巨变",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-021",
+      "year": 427,
+      "season": "春~秋",
+      "region": "中央大陆·阿斯拉王国",
+      "title": "阿斯拉王位争夺血战 & 女王爱丽儿登基",
+      "impact": "鲁迪辅佐爱丽儿返国，于水神列妲与北帝奥贝尔伏击下破局，斩杀大流士；爱丽儿加冕阿斯拉女王，希露菲卸下护卫回夏利亚安家；卢多佣兵团在夏利亚正式成立。",
+      "visibility": "全球震动",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-022",
+      "year": 428,
+      "season": "春~冬",
+      "region": "中央大陆纷争地带·西隆王国",
+      "title": "西隆王国政变与帕克斯自尽（龙神轮回最大变数）",
+      "impact": "帕克斯弑父夺权建立共和雏形，却遭多国联军与死神蓝道夫围困在卡隆要塞自尽；因帕克斯之死，本该诞生的拉普拉斯转生国『王龙王国建国史』彻底改写，龙神轮回出现前所未有的变数。",
+      "visibility": "区域震动",
+      "hitogami_related": true,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-023",
+      "year": 429,
+      "season": "春~秋",
+      "region": "米里斯大陆 / 魔大陆 / 毕黑利尔王国",
+      "title": "米里斯圣都破局 & 毕黑利尔最终决战",
+      "impact": "鲁迪借神子之力揭开塞妮丝心声化解拉托雷亚家族恩怨；率列强联军赴毕黑利尔迎战人神最后三使徒（基斯、北神三世、黄金斗神铠巴迪冈迪）；艾莉丝与瑞杰路德斩杀剑神加尔，鲁迪击败北神三世登临第七列强『泥沼』，封印斗神。",
+      "visibility": "全球震动",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-024",
+      "year": 430,
+      "season": "春~冬",
+      "region": "中央大陆",
+      "title": "战后盛世开启 · 《蛇足篇》和平纪元",
+      "impact": "人神棋子尽灭陷入沉寂，鲁迪携三妻与卢多佣兵团推进魔导科技、通信石板与全球友好网；瑞杰路德与诺伦渐生情愫。",
+      "visibility": "全球",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-025",
+      "year": 435,
+      "season": "全年",
+      "region": "剑之圣地 / 格雷拉特家",
+      "title": "奇诺夺取剑神之位 & 格雷拉特儿女成长",
+      "impact": "奇诺·布里兹于剑之圣地彻底蜕变击败加尔（或承袭剑神统绪），成为新任剑神；露西、菈菈、阿尔斯、齐格、莉莉、克莉丝汀娜陆续成长。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-026",
+      "year": 445,
+      "season": "全年",
+      "region": "北方大地 / 纷争地带",
+      "title": "《Jobless Oblige》齐格与帕克斯二世",
+      "impact": "次子齐格哈鲁特告别家门游历，结识帕克斯二世并走上成为『死神（冥王）』守护纷争地带的道路。",
+      "visibility": "区域",
+      "hitogami_related": false,
+      "can_butterfly": true
+    },
+    {
+      "id": "WE-027",
+      "year": 481,
+      "season": "冬",
+      "region": "北方大地·夏利亚 / 无之世界",
+      "title": "鲁迪乌斯 74 岁安息 · 白房间终局告别",
+      "impact": "鲁迪乌斯在儿孙与挚爱陪伴下寿终正寝，于无之世界从容告别陷入绝望的人神，此生无悔。",
+      "visibility": "史诗节点",
+      "hitogami_related": true,
+      "can_butterfly": false
+    },
+    {
+      "id": "WE-028",
+      "year": 500,
+      "season": "未知",
+      "region": "六面世界",
+      "title": "【终极绝对锚点】魔神拉普拉斯复活与第二次终局圣战",
+      "impact": "魔神拉普拉斯于甲龙历 500 年前后完全复活；救世主菈菈、龙神奥尔斯帝德与阿奇托迎来终结人神万年轮回的终局圣战。",
+      "visibility": "全球/终局",
+      "hitogami_related": true,
+      "can_butterfly": false
+    }
+  ]
+}
